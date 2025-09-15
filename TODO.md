@@ -1,0 +1,3 @@
+- [x] Update App.js to use className for main-content instead of inline style
+- [ ] Update App.css to add sidebar-open and sidebar-closed styles for main-content, and add hiding for sidebar on large screens when not open
+- [ ] Update Header.js to show the sidebar toggle button on all screen sizes
